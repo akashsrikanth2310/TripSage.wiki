@@ -4,4 +4,4 @@ Why Documentation : https://github.com/akashsrikanth2310/TripSage/wiki/Why-TripS
 
 How Documentation : https://github.com/akashsrikanth2310/TripSage/wiki/How-to-Download-and-Run-Application%3F
 
-What Documentation :
+What Documentation : https://github.com/akashsrikanth2310/TripSage/wiki/What-Documentation
