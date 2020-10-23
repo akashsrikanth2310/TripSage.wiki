@@ -4,4 +4,4 @@ TripSage is a website that is build on the Django framework, that will give user
 
 Watch the video below for more details on the website : 
 
-https://youtu.be/6ZF-kuAXmGc
+[<img src = "https://github.com/akashsrikanth2310/TripSage/blob/master/Assets/imageLInk.png">](https://youtu.be/6ZF-kuAXmGc)
