@@ -21,7 +21,9 @@ https://github.com/akashsrikanth2310/TripSage/wiki/How-to-Download-and-Run-Appli
 - We will be comparing the results with the Expedia website.
 - We draw inferences from the compilation after eliminating errors in observation.
 
-**Note:** *All personal and identifying information will be anonymized and not made public.*
+**Note:** 
+- *All personal and identifying information will be anonymized and not made public.*
+- *This project currently supports only 3 fixed locations as destination*
 
 This is the tentative way of how we plan to perform the software evaluation process.
 
